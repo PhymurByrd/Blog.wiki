@@ -7,6 +7,6 @@
 # 1-Tools
 
 * Linux Command:
-[.so/.a符号](www.baidu.com) | 
+[函数库内符号](https://github.com/PhymurByrd/Blog/wiki/函数库内符号查看方法)
 * Mac Command:
 * C/C++ Tools:
