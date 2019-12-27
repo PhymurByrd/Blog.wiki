@@ -6,4 +6,7 @@
 
 # 1-Tools
 
-`## 常用Linux/Mac Command`
+* Linux Command:
+[.so/.a符号](www.baidu.com) | 
+* Mac Command:
+* C/C++ Tools:
