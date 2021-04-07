@@ -1,9 +1,13 @@
 
 ### kernel/driver日志
 1.启动时Kernel boot option：loglevel=level
+
 2.运行时Runtime: dmesg -n level
+
 （注意：demsg -n level 改变的是console上的loglevel，dmesg命令仍然会打印出所有级别的系统信息。）
+
 3.运行时Runtime: echo $level > /proc/sys/kernel/printk
+
 4.运行时Runtime:写程序使用syslog系统调用（可以man syslog）
 
 ### siege多实例并发下载：
